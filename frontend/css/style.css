@@ -1,0 +1,108 @@
+:root {
+  --sidebar-bg: #16283f;
+  --sidebar-bg-2: #213f63;
+  --surface: #ffffff;
+  --line: #e8eef6;
+  --ink: #1c2d45;
+  --muted: #70839d;
+}
+
+body {
+  font-family: "Sora", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1000px 650px at -15% -5%, rgba(70, 145, 255, 0.12), transparent 60%),
+    radial-gradient(900px 600px at 120% 0%, rgba(38, 190, 182, 0.14), transparent 60%),
+    #f5f8fc;
+}
+
+.dashboard-title {
+  font-family: "Fraunces", serif;
+}
+
+.sidebar-panel {
+  background: linear-gradient(170deg, var(--sidebar-bg), var(--sidebar-bg-2));
+  min-height: 100vh;
+}
+
+.brand-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f9ffaf, #8bffe7);
+  color: #17304d;
+  display: grid;
+  place-items: center;
+}
+
+.app-logo-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.sidebar-link {
+  display: block;
+  color: rgba(255, 255, 255, 0.84);
+  text-decoration: none;
+  padding: 0.58rem 0.72rem;
+  border-radius: 0.62rem;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.top-navbar {
+  background: rgba(255, 255, 255, 0.86);
+  border-bottom: 1px solid rgba(28, 45, 69, 0.08);
+  backdrop-filter: blur(4px);
+}
+
+.stat-card {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(19, 35, 63, 0.05);
+  background: linear-gradient(180deg, #ffffff 0%, #fefeff 100%);
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.table > :not(caption) > * > * {
+  padding: 0.72rem 0.6rem;
+}
+
+.action-btns .btn {
+  min-width: 66px;
+}
+
+.chart-box {
+  height: 320px;
+  position: relative;
+}
+
+.app-footer {
+  border-top: 1px solid var(--line);
+  background: #f1f5fb;
+}
+
+.modal-content {
+  border-radius: 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #8ab8ff;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.12);
+}
+
+@media (max-width: 991.98px) {
+  .sidebar-panel {
+    min-height: auto;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+}
